@@ -14,6 +14,15 @@ export const app = new Hono();
 
 app.use("*", cors());
 
+app.get("/", (c) =>
+  c.json({
+    ok: true,
+    service: "npao-agent",
+    health: "/health",
+    docs: "https://github.com/diamitani/npao_4ds_framework-skill",
+  })
+);
+
 app.get("/health", (c) => c.json({ ok: true, service: "npao-agent" }));
 
 app.onError((err, c) => {
