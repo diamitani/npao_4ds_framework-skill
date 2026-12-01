@@ -1,21 +1,24 @@
 {
-  "name": "npao_4ds_framework",
+  "name": "npao",
   "full_name": "npao_4ds_framework-skill",
-  "category": "99-uncategorized",
-  "description": "NPAO Priority Framework + 4Ds Lifecycle",
-  "source_file": "NPAO_4Ds_FRAMEWORK.md",
+  "category": "productivity",
+  "description": "NPAO Schedule and Goal Manager \u2014 interview, 80% capacity planning, calendar and project-tool sync.",
+  "source_file": "skills/npao/SKILL.md",
   "created": "2026-08-28T17:21:19.790422",
   "author": "diamitani",
   "tags": [
-    "99_uncategorized",
+    "productivity",
     "ai_skill",
-    "agent_framework"
+    "calendar",
+    "project_management",
+    "npao",
+    "schedule"
   ],
   "framework": {
     "type": "SKILL.md",
     "compliance": "PAL v2.0",
     "intake_required": true,
-    "mcp_ready": false
+    "mcp_ready": true
   },
   "placeholders": {
     "{{COMPANY_NAME}}": "Replace with your company name",
@@ -25,5 +28,6 @@
     "{{HUBSPOT_PORTAL_ID}}": "HubSpot portal ID",
     "{{ADMIN_EMAIL}}": "Admin email address",
     "{{MEETINGS_URL}}": "Calendar meetings URL"
-  }
+  },
+  "version": "2.0.0"
 }
