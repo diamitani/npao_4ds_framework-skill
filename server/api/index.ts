@@ -1,12 +1,17 @@
 /**
  * Vercel serverless entry. The project root is `server/`.
- * Requests are rewritten to /api (see vercel.json) and handled by Hono.
- * Defaults to the .ics / CSV adapters unless env or the write request says otherwise.
+ * Requests may arrive as /health or /api/health depending on rewrite handling,
+ * so the same app is mounted at both "/" and "/api".
  */
+import { Hono } from "hono";
 import { handle } from "hono/vercel";
-import { app } from "../src/app.js";
+import { app as routes } from "../src/app.js";
 
 export const config = { runtime: "nodejs" };
+
+const app = new Hono();
+app.route("/", routes);
+app.route("/api", routes);
 
 const handler = handle(app);
 
