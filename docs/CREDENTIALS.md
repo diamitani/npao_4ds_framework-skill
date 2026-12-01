@@ -2,7 +2,7 @@
 
 The backend is deployed as the Vercel project `npao-platform` on the GPTPAT team. It boots without secrets and defaults to the `.ics` calendar and CSV/markdown project-tool fallbacks.
 
-**Live URL:** _pending first deploy — this file will be updated with the production URL._
+**Live URL:** https://npao-platform.vercel.app  (also https://npao-platform-gptpat.vercel.app)
 
 Set secrets in Vercel (not in git): Project **npao-platform** → Settings → Environment Variables. Apply each one to Production, Preview, and Development unless noted. After saving, redeploy so the new values are picked up.
 
@@ -31,8 +31,8 @@ Steps:
 2. Enable the **Google Calendar API**.
 3. APIs & Services → OAuth consent screen: configure an app (External or Internal). Add yourself as a test user if the app is in testing.
 4. APIs & Services → Credentials → Create credentials → OAuth client ID → **Web application**.
-5. Add authorized redirect URIs (replace `LIVE_URL` with the production URL, no trailing slash):
-   - `https://LIVE_URL/api/oauth/google/callback`
+5. Add authorized redirect URIs (replace `npao-platform.vercel.app` with the production URL, no trailing slash):
+   - `https://npao-platform.vercel.app/api/oauth/google/callback`
    - `http://localhost:8787/api/oauth/google/callback` (local)
 6. Scopes to request:
    - `https://www.googleapis.com/auth/calendar.events`
@@ -61,7 +61,7 @@ Steps:
 1. In [Microsoft Entra admin center](https://entra.microsoft.com/) → App registrations → New registration.
 2. Name it (for example, “NPAO Calendar”). Supported account types: personal + work, or single tenant, to match `MS_TENANT_ID`.
 3. Add a Web redirect URI:
-   - `https://LIVE_URL/api/oauth/microsoft/callback`
+   - `https://npao-platform.vercel.app/api/oauth/microsoft/callback`
    - `http://localhost:8787/api/oauth/microsoft/callback`
 4. Certificates & secrets → New client secret. Copy the **value** into `MS_CLIENT_SECRET` immediately.
 5. API permissions → Microsoft Graph → Delegated:
