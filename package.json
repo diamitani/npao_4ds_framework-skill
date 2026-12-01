@@ -1,0 +1,35 @@
+{
+  "name": "npao-skill",
+  "version": "2.0.0",
+  "description": "NPAO Schedule and Goal Manager skill — installable in any repo (Claude Code, Cursor, Codex, or generic agents).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diamitani/npao_4ds_framework-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/diamitani/npao_4ds_framework-skill/issues"
+  },
+  "homepage": "https://github.com/diamitani/npao_4ds_framework-skill",
+  "bin": {
+    "npao-skill": "install.sh"
+  },
+  "files": [
+    "install.sh",
+    "skills/",
+    "snippets/",
+    ".cursor/rules/npao.mdc",
+    "SKILL.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build:zip": "bash scripts/build-skill-zip.sh"
+  },
+  "keywords": [
+    "npao",
+    "skill",
+    "calendar",
+    "productivity",
+    "agent"
+  ]
+}

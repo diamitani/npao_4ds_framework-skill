@@ -1,0 +1,16 @@
+---
+description: Use NPAO to turn goals into an 80% capacity, time-boxed calendar and project-tool plan (Necessity, Priority, Anxiety, Opportunity).
+alwaysApply: false
+---
+
+When the user wants to plan goals, prioritize work, time-block, or add tasks to a calendar or project tool, follow the NPAO Schedule and Goal Manager skill at `.cursor/skills/npao/SKILL.md` (or `skills/npao/SKILL.md`).
+
+Key rules:
+
+- Interview one question at a time: goals, commitments, investment, then resources. Agree a weekly time allocation per goal.
+- Classify every task as Necessity, Anxiety, Priority, or Opportunity. Execute N → A → P → O. Anxiety runs before Priority.
+- Read the real calendar. Plan only 80% of free time; leave a 20% buffer.
+- Every task is exactly 15, 30, 60, or 120 minutes. Place Deep Work (120) in contiguous free slots. Do not fragment Priority into 15-minute scraps.
+- Show the plan and wait for explicit approval before creating calendar events or project-management tasks.
+- Calendar events and PM tasks stay linked: same name, same duration, same timing, cross-links, and a shared `NPAO-YYYYMMDD-##` ID.
+- Offer a weekly review and an optional recurring check-in.
